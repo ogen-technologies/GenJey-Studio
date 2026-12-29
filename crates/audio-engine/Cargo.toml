@@ -1,0 +1,10 @@
+[package]
+name = "studio-audio-engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+studio-realtime-contracts = { path = "../realtime-contracts" }
+studio-dsp = { path = "../dsp" }
+rtrb.workspace = true

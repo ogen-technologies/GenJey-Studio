@@ -1,0 +1,43 @@
+name: Sources et licences
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Préparer les dépendances verrouillées
+        run: cargo fetch --locked
+      - name: Vérifier les licences et le formatage
+        run: |
+          python3 scripts/licenses.py --check
+          cargo fmt --all -- --check
+      - name: Tester le domaine, le DSP et les outils sans Qt
+        run: cargo test --locked -p studio-domain -p studio-dsp -p xtask
+      - name: Contrôler le dépôt public sans envoi
+        run: |
+          python3 scripts/release.py --public-bundle --output "$RUNNER_TEMP/snapshot"
+          git clone --quiet "$RUNNER_TEMP"/snapshot/*.bundle "$RUNNER_TEMP/public"
+          cd "$RUNNER_TEMP/public"
+          git fsck --strict
+          test "$(git rev-list --all --count)" = 1
+          test "$(git log -1 --format=%ae/%ce)" = 'genjey-studio@localhost/genjey-studio@localhost'
+          test -f "$RUNNER_TEMP/snapshot/genjey-studio-$(git describe --tags --exact-match).bundle"
+          test -f .github/workflows/checks.yml
+          test ! -e docs/product/PROJECT_SPEC.md
+          test ! -e docs/validation
+      - name: Fabriquer les sources sans publier
+        env:
+          CARGO_NET_OFFLINE: "true"
+        run: python3 scripts/release.py --source-only

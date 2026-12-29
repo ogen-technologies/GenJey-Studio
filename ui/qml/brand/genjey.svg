@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>GenJey Studio</title>
+  <defs>
+    <linearGradient id="plate" x1=".22" y1="0" x2=".78" y2="1">
+      <stop stop-color="#213649"/>
+      <stop offset="1" stop-color="#0a101d"/>
+    </linearGradient>
+    <linearGradient id="groove" gradientUnits="userSpaceOnUse" x1="34" y1="21" x2="92" y2="109">
+      <stop stop-color="#69ffe0"/>
+      <stop offset=".48" stop-color="#26d2e8"/>
+      <stop offset="1" stop-color="#459aff"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="31" fill="url(#plate)" stroke="#384959" stroke-width="1.25"/>
+  <path fill="url(#groove)" d="M101.54 32.5 89.28 42.79A33 33 0 1 0 96.02 72H81L87 56H113V64A49 49 0 1 1 101.54 32.5Z"/>
+  <path fill="#effbff" d="M77 45V67C77 79 70 86 58 86H48L41 73H56Q64 73 64 66V45A6.5 6.5 0 0 1 77 45Z"/>
+  <path d="M55 52V63M43 60V63" fill="none" stroke="#effbff" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,39 @@
+# Shared by the source release and the public Git snapshot. Keep the GitHub
+# templates in the public repository. release.py omits them from the tarball.
+AGENTS.md export-ignore
+.env* export-ignore
+*.bundle export-ignore
+.tools export-ignore
+projects export-ignore
+studio-project export-ignore
+maintenance-archive export-ignore
+audio-prepared export-ignore
+demo-generated export-ignore
+dist export-ignore
+target export-ignore
+.validation export-ignore
+docs/coordination export-ignore
+docs/maintenance export-ignore
+docs/validation export-ignore
+docs/product/ARCHITECTURE_REFERENCE.* export-ignore
+docs/product/PROJECT_SPEC.md export-ignore
+docs/product/AUDIT_MAO_28.md export-ignore
+docs/product/UI_REFERENCE.md export-ignore
+docs/product/MILESTONES.md export-ignore
+docs/product/WORKFLOW_SAMPLE_FX.md export-ignore
+docs/adr export-ignore
+docs/contracts export-ignore
+scripts/cache-index.py export-ignore
+
+# Preserve exact bytes for licenses, fixtures and demo sessions.
+LICENSE -text
+LICENSES/** -text
+docs/licenses/** -text
+docs/THIRD_PARTY_NOTICES.txt -text
+*.png binary
+*.wav binary
+*.mp3 binary
+*.mid binary
+*.pcm binary
+*.bin binary
+*.journal binary

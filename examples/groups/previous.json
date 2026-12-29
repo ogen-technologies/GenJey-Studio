@@ -1,0 +1,285 @@
+{
+  "revision": 16,
+  "document": {
+    "version": 7,
+    "id": 11661508418301148480,
+    "name": "Boucle originale — 120 BPM",
+    "next_id": 17,
+    "tempo_milli_bpm": 120000,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 3,
+        "name": "Batterie",
+        "kind": "Audio",
+        "gain": 0.65,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": null,
+        "solo": false,
+        "effects": []
+      },
+      {
+        "id": 6,
+        "name": "Accords",
+        "kind": "Audio",
+        "gain": 0.65,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#d5a768",
+        "device": null,
+        "solo": false,
+        "effects": []
+      },
+      {
+        "id": 9,
+        "name": "Basse",
+        "kind": "Audio",
+        "gain": 0.65,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#98bc7a",
+        "device": null,
+        "solo": false,
+        "effects": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": 14,
+        "name": "Retour réverbération",
+        "kind": "Bus",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#b69dd9",
+        "device": null,
+        "solo": false,
+        "effects": [
+          15
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "id": 2,
+        "hash": "0551b809b6224af1958584f8a48e08c51f3fa81ea63b63eec6a3a1b62aa01342",
+        "relative_path": "media/0551b809b6224af1958584f8a48e08c51f3fa81ea63b63eec6a3a1b62aa01342.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 192000
+      },
+      {
+        "id": 5,
+        "hash": "878b7a6a136fcd3d02ae9af55e9773ce3f6cacdf4d07f78770ffef9dac88aab5",
+        "relative_path": "media/878b7a6a136fcd3d02ae9af55e9773ce3f6cacdf4d07f78770ffef9dac88aab5.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 192000
+      },
+      {
+        "id": 8,
+        "hash": "64c9cf573538b0c069c7b249a9292a57618f1976f98cd38b473c7e8b0d7f984d",
+        "relative_path": "media/64c9cf573538b0c069c7b249a9292a57618f1976f98cd38b473c7e8b0d7f984d.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 192000
+      }
+    ],
+    "clips": [
+      {
+        "id": 4,
+        "content": {
+          "kind": "Audio",
+          "asset": 2,
+          "source_offset": 0,
+          "source_length": 192000
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false,
+        "comp_crossfades": []
+      },
+      {
+        "id": 7,
+        "content": {
+          "kind": "Audio",
+          "asset": 5,
+          "source_offset": 0,
+          "source_length": 192000
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false,
+        "comp_crossfades": []
+      },
+      {
+        "id": 10,
+        "content": {
+          "kind": "Audio",
+          "asset": 8,
+          "source_offset": 0,
+          "source_length": 192000
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false,
+        "comp_crossfades": []
+      }
+    ],
+    "placements": [
+      {
+        "clip": 4,
+        "track": 3,
+        "start": 0
+      },
+      {
+        "clip": 7,
+        "track": 6,
+        "start": 0
+      },
+      {
+        "clip": 10,
+        "track": 9,
+        "start": 0
+      }
+    ],
+    "patterns": [],
+    "devices": [
+      {
+        "id": 11,
+        "kind": {
+          "kind": "Effect",
+          "state": {
+            "program": {
+              "kind": "ParametricEq",
+              "frequency_hz": 90.0,
+              "q": 0.8,
+              "gain_db": -3.0
+            },
+            "bypassed": false
+          }
+        }
+      },
+      {
+        "id": 12,
+        "kind": {
+          "kind": "Effect",
+          "state": {
+            "program": {
+              "kind": "Compressor",
+              "threshold_db": -24.0,
+              "ratio": 6.0,
+              "attack_ms": 1.0,
+              "release_ms": 140.0,
+              "makeup_db": 0.0,
+              "lookahead_ms": 5.0,
+              "mix": 1.0
+            },
+            "bypassed": false
+          }
+        }
+      },
+      {
+        "id": 15,
+        "kind": {
+          "kind": "Effect",
+          "state": {
+            "program": {
+              "kind": "Reverb",
+              "room_size": 0.6,
+              "damping": 0.4,
+              "mix": 1.0
+            },
+            "bypassed": false
+          }
+        }
+      }
+    ],
+    "routing": {
+      "connections": [
+        {
+          "id": {
+            "Main": 3
+          },
+          "source": {
+            "TrackOutput": 3
+          },
+          "destination": "MasterInput",
+          "gain": 1.0,
+          "tap": "PostFader"
+        },
+        {
+          "id": {
+            "Main": 6
+          },
+          "source": {
+            "TrackOutput": 6
+          },
+          "destination": "MasterInput",
+          "gain": 1.0,
+          "tap": "PostFader"
+        },
+        {
+          "id": {
+            "Main": 9
+          },
+          "source": {
+            "TrackOutput": 9
+          },
+          "destination": "MasterInput",
+          "gain": 1.0,
+          "tap": "PostFader"
+        },
+        {
+          "id": {
+            "Main": 14
+          },
+          "source": {
+            "TrackOutput": 14
+          },
+          "destination": "MasterInput",
+          "gain": 1.0,
+          "tap": "PostFader"
+        },
+        {
+          "id": {
+            "Send": 16
+          },
+          "source": {
+            "TrackOutput": 6
+          },
+          "destination": {
+            "BusInput": 14
+          },
+          "gain": 0.3,
+          "tap": "PostFader"
+        }
+      ],
+      "sidechains": [
+        {
+          "id": 13,
+          "source": {
+            "TrackOutput": 3
+          },
+          "destination": {
+            "SidechainInput": 12
+          },
+          "gain": 1.0,
+          "tap": "PreFader"
+        }
+      ]
+    },
+    "take_sets": [],
+    "track_groups": []
+  }
+}

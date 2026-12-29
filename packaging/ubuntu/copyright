@@ -1,0 +1,16 @@
+GenJey Studio
+Copyright (c) 2026 Studio contributors
+
+The program as a whole is free software under the GNU General Public
+License, version 3 only (GPL-3.0-only). No warranty is provided to the
+extent permitted by law. See /usr/share/common-licenses/GPL-3 or the
+complete copy installed at /usr/share/doc/genjey-studio/LICENSE.
+
+The original MIT copyright and permission notice in LICENSES/MIT.txt
+applies to the pre-existing MIT code and to the GenJey Studio SVG artwork.
+The complete attribution, scope, source distribution instructions and
+third-party license texts accompany this file in NOTICE, LICENSES/ and
+THIRD_PARTY_NOTICES.txt. Qt is dynamically linked under GNU LGPL version 3.
+See /usr/share/common-licenses/LGPL-3 or LICENSES/LGPL-3.0-only.txt.
+
+Source repository: https://github.com/ogen-technologies/GenJey-Studio

@@ -1,0 +1,501 @@
+{
+  "revision": 39,
+  "document": {
+    "version": 2,
+    "id": 10002511533665504929,
+    "name": "Boucle originale — samples et pads",
+    "next_id": 57,
+    "tempo_milli_bpm": 120000,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 8,
+        "name": "Batterie · 36 / 38 / 42",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": 9
+      },
+      {
+        "id": 37,
+        "name": "Sampler · source C4 / 44,1 kHz",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#d5a768",
+        "device": 38
+      },
+      {
+        "id": 49,
+        "name": "Basse synthé",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#98bc7a",
+        "device": 50
+      }
+    ],
+    "assets": [
+      {
+        "id": 2,
+        "hash": "12ca09503c951b589436a00ba51a2d246c8eab3fbacbf48409e909ea6f1d8396",
+        "relative_path": "media/12ca09503c951b589436a00ba51a2d246c8eab3fbacbf48409e909ea6f1d8396.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 14400
+      },
+      {
+        "id": 3,
+        "hash": "840ed94bea23370b3729060032c4392657bb705e948043f99c28205d253eb4fc",
+        "relative_path": "media/840ed94bea23370b3729060032c4392657bb705e948043f99c28205d253eb4fc.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 8640
+      },
+      {
+        "id": 4,
+        "hash": "fab72aaebcce7c9599759372739c8a41e136708344e0e30cb2cdefeaac5f3650",
+        "relative_path": "media/fab72aaebcce7c9599759372739c8a41e136708344e0e30cb2cdefeaac5f3650.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 2640
+      },
+      {
+        "id": 36,
+        "hash": "161b1c768700d925fe025e75d784c5074299cc2807ee548e453a23d38ad0c44e",
+        "relative_path": "media/161b1c768700d925fe025e75d784c5074299cc2807ee548e453a23d38ad0c44e.wav",
+        "sample_rate": 44100,
+        "channels": 2,
+        "frames": 44100
+      }
+    ],
+    "clips": [
+      {
+        "id": 11,
+        "content": {
+          "kind": "Notes",
+          "pattern": 10,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      },
+      {
+        "id": 40,
+        "content": {
+          "kind": "Notes",
+          "pattern": 39,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      },
+      {
+        "id": 52,
+        "content": {
+          "kind": "Notes",
+          "pattern": 51,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      }
+    ],
+    "placements": [
+      {
+        "clip": 11,
+        "track": 8,
+        "start": 0
+      },
+      {
+        "clip": 40,
+        "track": 37,
+        "start": 0
+      },
+      {
+        "clip": 52,
+        "track": 49,
+        "start": 0
+      }
+    ],
+    "patterns": [
+      {
+        "id": 10,
+        "name": "Batterie · 36 / 38 / 42",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 12,
+            "key": 42,
+            "velocity": 85,
+            "start": 0,
+            "length": 115200
+          },
+          {
+            "id": 13,
+            "key": 36,
+            "velocity": 100,
+            "start": 0,
+            "length": 480000
+          },
+          {
+            "id": 14,
+            "key": 42,
+            "velocity": 62,
+            "start": 480000,
+            "length": 115200
+          },
+          {
+            "id": 15,
+            "key": 42,
+            "velocity": 85,
+            "start": 960000,
+            "length": 115200
+          },
+          {
+            "id": 16,
+            "key": 38,
+            "velocity": 100,
+            "start": 960000,
+            "length": 480000
+          },
+          {
+            "id": 17,
+            "key": 42,
+            "velocity": 62,
+            "start": 1440000,
+            "length": 115200
+          },
+          {
+            "id": 18,
+            "key": 42,
+            "velocity": 85,
+            "start": 1920000,
+            "length": 115200
+          },
+          {
+            "id": 19,
+            "key": 36,
+            "velocity": 100,
+            "start": 1920000,
+            "length": 480000
+          },
+          {
+            "id": 20,
+            "key": 42,
+            "velocity": 62,
+            "start": 2400000,
+            "length": 115200
+          },
+          {
+            "id": 21,
+            "key": 42,
+            "velocity": 85,
+            "start": 2880000,
+            "length": 115200
+          },
+          {
+            "id": 22,
+            "key": 38,
+            "velocity": 100,
+            "start": 2880000,
+            "length": 480000
+          },
+          {
+            "id": 23,
+            "key": 42,
+            "velocity": 62,
+            "start": 3360000,
+            "length": 115200
+          },
+          {
+            "id": 24,
+            "key": 42,
+            "velocity": 85,
+            "start": 3840000,
+            "length": 115200
+          },
+          {
+            "id": 25,
+            "key": 36,
+            "velocity": 100,
+            "start": 3840000,
+            "length": 480000
+          },
+          {
+            "id": 26,
+            "key": 42,
+            "velocity": 62,
+            "start": 4320000,
+            "length": 115200
+          },
+          {
+            "id": 27,
+            "key": 42,
+            "velocity": 85,
+            "start": 4800000,
+            "length": 115200
+          },
+          {
+            "id": 28,
+            "key": 38,
+            "velocity": 100,
+            "start": 4800000,
+            "length": 480000
+          },
+          {
+            "id": 29,
+            "key": 42,
+            "velocity": 62,
+            "start": 5280000,
+            "length": 115200
+          },
+          {
+            "id": 30,
+            "key": 42,
+            "velocity": 85,
+            "start": 5760000,
+            "length": 115200
+          },
+          {
+            "id": 31,
+            "key": 36,
+            "velocity": 100,
+            "start": 5760000,
+            "length": 480000
+          },
+          {
+            "id": 32,
+            "key": 42,
+            "velocity": 62,
+            "start": 6240000,
+            "length": 115200
+          },
+          {
+            "id": 33,
+            "key": 42,
+            "velocity": 85,
+            "start": 6720000,
+            "length": 115200
+          },
+          {
+            "id": 34,
+            "key": 38,
+            "velocity": 100,
+            "start": 6720000,
+            "length": 480000
+          },
+          {
+            "id": 35,
+            "key": 42,
+            "velocity": 62,
+            "start": 7200000,
+            "length": 115200
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "name": "Sampler · source C4 / 44,1 kHz",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 41,
+            "key": 60,
+            "velocity": 96,
+            "start": 0,
+            "length": 624000
+          },
+          {
+            "id": 42,
+            "key": 64,
+            "velocity": 96,
+            "start": 960000,
+            "length": 624000
+          },
+          {
+            "id": 43,
+            "key": 67,
+            "velocity": 96,
+            "start": 1920000,
+            "length": 624000
+          },
+          {
+            "id": 44,
+            "key": 64,
+            "velocity": 96,
+            "start": 2880000,
+            "length": 624000
+          },
+          {
+            "id": 45,
+            "key": 62,
+            "velocity": 96,
+            "start": 3840000,
+            "length": 624000
+          },
+          {
+            "id": 46,
+            "key": 65,
+            "velocity": 96,
+            "start": 4800000,
+            "length": 624000
+          },
+          {
+            "id": 47,
+            "key": 69,
+            "velocity": 96,
+            "start": 5760000,
+            "length": 624000
+          },
+          {
+            "id": 48,
+            "key": 65,
+            "velocity": 96,
+            "start": 6720000,
+            "length": 624000
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "name": "Basse synthé",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 53,
+            "key": 36,
+            "velocity": 105,
+            "start": 0,
+            "length": 1440000
+          },
+          {
+            "id": 54,
+            "key": 36,
+            "velocity": 105,
+            "start": 1920000,
+            "length": 1440000
+          },
+          {
+            "id": 55,
+            "key": 38,
+            "velocity": 105,
+            "start": 3840000,
+            "length": 1440000
+          },
+          {
+            "id": 56,
+            "key": 38,
+            "velocity": 105,
+            "start": 5760000,
+            "length": 1440000
+          }
+        ]
+      }
+    ],
+    "devices": [
+      {
+        "id": 9,
+        "kind": {
+          "kind": "DrumRack",
+          "state": [
+            {
+              "id": 5,
+              "note": 36,
+              "name": "Grosse caisse",
+              "program": {
+                "asset": 2,
+                "params": {
+                  "root_key": 36,
+                  "attack_ms": 1.0,
+                  "release_ms": 30.0,
+                  "gain": 1.0,
+                  "pan": 0.0,
+                  "looping": false
+                }
+              }
+            },
+            {
+              "id": 6,
+              "note": 38,
+              "name": "Caisse claire",
+              "program": {
+                "asset": 3,
+                "params": {
+                  "root_key": 38,
+                  "attack_ms": 1.0,
+                  "release_ms": 30.0,
+                  "gain": 1.0,
+                  "pan": 0.0,
+                  "looping": false
+                }
+              }
+            },
+            {
+              "id": 7,
+              "note": 42,
+              "name": "Charleston",
+              "program": {
+                "asset": 4,
+                "params": {
+                  "root_key": 42,
+                  "attack_ms": 1.0,
+                  "release_ms": 30.0,
+                  "gain": 1.0,
+                  "pan": 0.0,
+                  "looping": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 38,
+        "kind": {
+          "kind": "Sampler",
+          "state": {
+            "asset": 36,
+            "params": {
+              "root_key": 60,
+              "attack_ms": 1.0,
+              "release_ms": 30.0,
+              "gain": 0.8,
+              "pan": 0.0,
+              "looping": true
+            }
+          }
+        }
+      },
+      {
+        "id": 50,
+        "kind": {
+          "kind": "SubtractiveSynth",
+          "state": {
+            "waveform": "Sine",
+            "attack_ms": 5.0,
+            "decay_ms": 150.0,
+            "sustain": 0.65,
+            "release_ms": 120.0,
+            "cutoff_hz": 1400.0,
+            "gain": 0.11
+          }
+        }
+      }
+    ]
+  }
+}

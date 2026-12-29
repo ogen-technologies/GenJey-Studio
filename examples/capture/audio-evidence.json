@@ -1,0 +1,15 @@
+{
+  "capture_frames": 96000,
+  "channels": 2,
+  "device_clock_wrap_tested": true,
+  "durable_frames": 96000,
+  "first_transport_frame": 12000,
+  "mix_sha256": "e99e8614d906d67ae289fcc0aae58069d2901ff3086c92e095d8923fbf3b4183",
+  "peak": 0.15034793317317963,
+  "raw_sha256": "353790d6ddaac3d39dd0face4f8ad2ce3db14a5f6c8c3ed6397b656041080465",
+  "render_frames": 108453,
+  "reopened_mix_identical": true,
+  "sample_rate": 48000,
+  "undo_preserves_media": true,
+  "validation": "CORE_HEADLESS input fixture, no hardware"
+}

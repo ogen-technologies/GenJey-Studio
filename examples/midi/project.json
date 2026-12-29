@@ -1,0 +1,341 @@
+{
+  "revision": 1,
+  "document": {
+    "version": 2,
+    "id": 16904914713998785598,
+    "name": "Composition MIDI originale",
+    "next_id": 38,
+    "tempo_milli_bpm": 120000,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 2,
+        "name": "Mélodie · canal 1",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": 3
+      },
+      {
+        "id": 14,
+        "name": "Basse · canal 2",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#d5a768",
+        "device": 15
+      },
+      {
+        "id": 26,
+        "name": "Contrechant · canal 3",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#98bc7a",
+        "device": 27
+      }
+    ],
+    "assets": [],
+    "clips": [
+      {
+        "id": 5,
+        "content": {
+          "kind": "Notes",
+          "pattern": 4,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      },
+      {
+        "id": 17,
+        "content": {
+          "kind": "Notes",
+          "pattern": 16,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      },
+      {
+        "id": 29,
+        "content": {
+          "kind": "Notes",
+          "pattern": 28,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      }
+    ],
+    "placements": [
+      {
+        "clip": 5,
+        "track": 2,
+        "start": 0
+      },
+      {
+        "clip": 17,
+        "track": 14,
+        "start": 0
+      },
+      {
+        "clip": 29,
+        "track": 26,
+        "start": 0
+      }
+    ],
+    "patterns": [
+      {
+        "id": 4,
+        "name": "Mélodie · canal 1",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 6,
+            "key": 60,
+            "velocity": 90,
+            "start": 0,
+            "length": 720000
+          },
+          {
+            "id": 7,
+            "key": 64,
+            "velocity": 90,
+            "start": 960000,
+            "length": 720000
+          },
+          {
+            "id": 8,
+            "key": 67,
+            "velocity": 90,
+            "start": 1920000,
+            "length": 720000
+          },
+          {
+            "id": 9,
+            "key": 72,
+            "velocity": 90,
+            "start": 2880000,
+            "length": 720000
+          },
+          {
+            "id": 10,
+            "key": 67,
+            "velocity": 90,
+            "start": 3840000,
+            "length": 720000
+          },
+          {
+            "id": 11,
+            "key": 64,
+            "velocity": 90,
+            "start": 4800000,
+            "length": 720000
+          },
+          {
+            "id": 12,
+            "key": 62,
+            "velocity": 90,
+            "start": 5760000,
+            "length": 720000
+          },
+          {
+            "id": 13,
+            "key": 67,
+            "velocity": 90,
+            "start": 6720000,
+            "length": 720000
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "Basse · canal 2",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 18,
+            "key": 36,
+            "velocity": 100,
+            "start": 0,
+            "length": 720000
+          },
+          {
+            "id": 19,
+            "key": 36,
+            "velocity": 100,
+            "start": 960000,
+            "length": 720000
+          },
+          {
+            "id": 20,
+            "key": 43,
+            "velocity": 100,
+            "start": 1920000,
+            "length": 720000
+          },
+          {
+            "id": 21,
+            "key": 43,
+            "velocity": 100,
+            "start": 2880000,
+            "length": 720000
+          },
+          {
+            "id": 22,
+            "key": 38,
+            "velocity": 100,
+            "start": 3840000,
+            "length": 720000
+          },
+          {
+            "id": 23,
+            "key": 38,
+            "velocity": 100,
+            "start": 4800000,
+            "length": 720000
+          },
+          {
+            "id": 24,
+            "key": 43,
+            "velocity": 100,
+            "start": 5760000,
+            "length": 720000
+          },
+          {
+            "id": 25,
+            "key": 43,
+            "velocity": 100,
+            "start": 6720000,
+            "length": 720000
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "name": "Contrechant · canal 3",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 30,
+            "key": 55,
+            "velocity": 70,
+            "start": 0,
+            "length": 720000
+          },
+          {
+            "id": 31,
+            "key": 59,
+            "velocity": 70,
+            "start": 960000,
+            "length": 720000
+          },
+          {
+            "id": 32,
+            "key": 62,
+            "velocity": 70,
+            "start": 1920000,
+            "length": 720000
+          },
+          {
+            "id": 33,
+            "key": 59,
+            "velocity": 70,
+            "start": 2880000,
+            "length": 720000
+          },
+          {
+            "id": 34,
+            "key": 57,
+            "velocity": 70,
+            "start": 3840000,
+            "length": 720000
+          },
+          {
+            "id": 35,
+            "key": 60,
+            "velocity": 70,
+            "start": 4800000,
+            "length": 720000
+          },
+          {
+            "id": 36,
+            "key": 64,
+            "velocity": 70,
+            "start": 5760000,
+            "length": 720000
+          },
+          {
+            "id": 37,
+            "key": 60,
+            "velocity": 70,
+            "start": 6720000,
+            "length": 720000
+          }
+        ]
+      }
+    ],
+    "devices": [
+      {
+        "id": 3,
+        "kind": {
+          "kind": "SubtractiveSynth",
+          "state": {
+            "waveform": "Saw",
+            "attack_ms": 5.0,
+            "decay_ms": 150.0,
+            "sustain": 0.65,
+            "release_ms": 120.0,
+            "cutoff_hz": 1800.0,
+            "gain": 0.2
+          }
+        }
+      },
+      {
+        "id": 15,
+        "kind": {
+          "kind": "SubtractiveSynth",
+          "state": {
+            "waveform": "Saw",
+            "attack_ms": 5.0,
+            "decay_ms": 150.0,
+            "sustain": 0.65,
+            "release_ms": 120.0,
+            "cutoff_hz": 1800.0,
+            "gain": 0.2
+          }
+        }
+      },
+      {
+        "id": 27,
+        "kind": {
+          "kind": "SubtractiveSynth",
+          "state": {
+            "waveform": "Saw",
+            "attack_ms": 5.0,
+            "decay_ms": 150.0,
+            "sustain": 0.65,
+            "release_ms": 120.0,
+            "cutoff_hz": 1800.0,
+            "gain": 0.2
+          }
+        }
+      }
+    ]
+  }
+}

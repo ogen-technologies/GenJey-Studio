@@ -1,0 +1,21 @@
+{
+  "conversion_identical": true,
+  "crossfade_source_frames": 442,
+  "mix_sha256": "c89f98a0efbe5ca52bf91d9b236ca4a3c68fa6c5269b4ef18d6c5979c941e749",
+  "original_sha256": "f922ce4a525758dc4955d712bc2325da65934820df8a32e22724a4e09d058146",
+  "peak": 0.2350940704345703,
+  "portable_copy_identical": true,
+  "region_count": 2,
+  "render_frames": 192000,
+  "reopen_identical": true,
+  "sample_rate_render": 48000,
+  "sample_rate_source": 44100,
+  "sources_sha256": [
+    "70b5ca66e3a2684ce8fb30254c9b6377837c26bc5451f858eac8e88b0d5c1c08",
+    "0f1c4018633e5666de4795b3ac40cfb49bb8f7d17d69df8badc1827f138093a4"
+  ],
+  "take_count": 2,
+  "trim_source_frames": 137,
+  "undo_redo_preserves_content": true,
+  "validation": "CORE_HEADLESS, no hardware listening"
+}

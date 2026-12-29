@@ -1,0 +1,36 @@
+/target/
+/.tools/
+/dist/
+/demo-generated/
+/.validation/
+/maintenance-archive/
+/projects/
+/studio-project/
+/vendor/
+/SOURCE_REVISION
+/.env
+/.env.local
+/.env.*
+*.bundle
+/audio-prepared/
+
+# Keep local production data and internal project notes out of commits.
+# Match the paths omitted from the source distribution in .gitattributes.
+/AGENTS.md
+/docs/adr/
+/docs/contracts/
+/docs/coordination/
+/docs/maintenance/
+/docs/validation/
+/docs/product/ARCHITECTURE_REFERENCE.*
+/docs/product/PROJECT_SPEC.md
+/docs/product/AUDIT_MAO_28.md
+/docs/product/MILESTONES.md
+/docs/product/UI_REFERENCE.md
+/docs/product/WORKFLOW_SAMPLE_FX.md
+/scripts/cache-index.py
+
+*.partial
+.qmlls.ini
+__pycache__/
+*.pyc

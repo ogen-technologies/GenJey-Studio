@@ -1,0 +1,127 @@
+{
+  "revision": 4,
+  "document": {
+    "version": 6,
+    "id": 14922999267914968664,
+    "name": "Capture originale en boucle — quatre passages",
+    "next_id": 11,
+    "tempo_milli_bpm": 120000,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 2,
+        "name": "Capture en boucle",
+        "kind": "Audio",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": null,
+        "solo": false,
+        "effects": []
+      }
+    ],
+    "assets": [
+      {
+        "id": 3,
+        "hash": "048a03b3aed8263a2190086b620825ae6d21f5c2ecd7c27e2e6fcf045b808882",
+        "relative_path": "media/048a03b3aed8263a2190086b620825ae6d21f5c2ecd7c27e2e6fcf045b808882.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 144000
+      }
+    ],
+    "clips": [
+      {
+        "id": 10,
+        "content": {
+          "kind": "CompAudio",
+          "take_set": 4,
+          "source_offset": 0,
+          "source_length": 48000
+        },
+        "length": 1920000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false,
+        "comp_crossfades": []
+      }
+    ],
+    "placements": [
+      {
+        "clip": 10,
+        "track": 2,
+        "start": 240000
+      }
+    ],
+    "patterns": [],
+    "devices": [],
+    "routing": {
+      "connections": [
+        {
+          "id": {
+            "Main": 2
+          },
+          "source": {
+            "TrackOutput": 2
+          },
+          "destination": "MasterInput",
+          "gain": 1.0,
+          "tap": "PostFader"
+        }
+      ],
+      "sidechains": []
+    },
+    "take_sets": [
+      {
+        "id": 4,
+        "sample_rate": 48000,
+        "length": 48000,
+        "lanes": [
+          {
+            "id": 5,
+            "name": "Passage 1 — partiel",
+            "asset": 3,
+            "source_offset": 0,
+            "source_length": 36000,
+            "destination_start": 12000
+          },
+          {
+            "id": 6,
+            "name": "Passage 2 — complet",
+            "asset": 3,
+            "source_offset": 36000,
+            "source_length": 48000,
+            "destination_start": 0
+          },
+          {
+            "id": 7,
+            "name": "Passage 3 — complet",
+            "asset": 3,
+            "source_offset": 84000,
+            "source_length": 48000,
+            "destination_start": 0
+          },
+          {
+            "id": 8,
+            "name": "Passage 4 — partiel",
+            "asset": 3,
+            "source_offset": 132000,
+            "source_length": 12000,
+            "destination_start": 0
+          }
+        ],
+        "regions": [
+          {
+            "id": 9,
+            "start": 0,
+            "length": 48000,
+            "lane": 7
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=GenJey Studio
+GenericName=Digital Audio Workstation
+GenericName[fr]=Station de travail audio et MIDI
+Comment=Record, edit and mix audio and MIDI
+Comment[fr]=Enregistrer, monter et mixer des pistes audio et MIDI
+TryExec=genjey-studio
+Exec=genjey-studio
+Icon=io.github.ogensec.genjeystudio
+StartupWMClass=GenJey Studio
+Terminal=false
+Categories=AudioVideo;Audio;AudioVideoEditing;Midi;
+Keywords=DAW;MIDI;mixing;recording;
+Keywords[fr]=MAO;MIDI;mixage;enregistrement;
+StartupNotify=true
+SingleMainWindow=true

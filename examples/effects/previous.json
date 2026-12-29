@@ -1,0 +1,139 @@
+{
+  "revision": 3,
+  "document": {
+    "version": 3,
+    "id": 11054658348833921373,
+    "name": "Boucle originale — 120 BPM",
+    "next_id": 11,
+    "tempo_milli_bpm": 120000,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 3,
+        "name": "Batterie",
+        "kind": "Audio",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": null,
+        "solo": false,
+        "effects": []
+      },
+      {
+        "id": 6,
+        "name": "Accords",
+        "kind": "Audio",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#d5a768",
+        "device": null,
+        "solo": false,
+        "effects": []
+      },
+      {
+        "id": 9,
+        "name": "Basse",
+        "kind": "Audio",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#98bc7a",
+        "device": null,
+        "solo": false,
+        "effects": []
+      }
+    ],
+    "assets": [
+      {
+        "id": 2,
+        "hash": "0551b809b6224af1958584f8a48e08c51f3fa81ea63b63eec6a3a1b62aa01342",
+        "relative_path": "media/0551b809b6224af1958584f8a48e08c51f3fa81ea63b63eec6a3a1b62aa01342.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 192000
+      },
+      {
+        "id": 5,
+        "hash": "878b7a6a136fcd3d02ae9af55e9773ce3f6cacdf4d07f78770ffef9dac88aab5",
+        "relative_path": "media/878b7a6a136fcd3d02ae9af55e9773ce3f6cacdf4d07f78770ffef9dac88aab5.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 192000
+      },
+      {
+        "id": 8,
+        "hash": "64c9cf573538b0c069c7b249a9292a57618f1976f98cd38b473c7e8b0d7f984d",
+        "relative_path": "media/64c9cf573538b0c069c7b249a9292a57618f1976f98cd38b473c7e8b0d7f984d.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "frames": 192000
+      }
+    ],
+    "clips": [
+      {
+        "id": 4,
+        "content": {
+          "kind": "Audio",
+          "asset": 2,
+          "source_offset": 0,
+          "source_length": 192000
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      },
+      {
+        "id": 7,
+        "content": {
+          "kind": "Audio",
+          "asset": 5,
+          "source_offset": 0,
+          "source_length": 192000
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      },
+      {
+        "id": 10,
+        "content": {
+          "kind": "Audio",
+          "asset": 8,
+          "source_offset": 0,
+          "source_length": 192000
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      }
+    ],
+    "placements": [
+      {
+        "clip": 4,
+        "track": 3,
+        "start": 0
+      },
+      {
+        "clip": 7,
+        "track": 6,
+        "start": 0
+      },
+      {
+        "clip": 10,
+        "track": 9,
+        "start": 0
+      }
+    ],
+    "patterns": [],
+    "devices": []
+  }
+}

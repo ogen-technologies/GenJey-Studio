@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ogensec.genjeystudio</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>GenJey Studio</name>
+  <summary>Record, edit and mix audio and MIDI tracks</summary>
+  <summary xml:lang="fr">Enregistrer, monter et mixer des pistes audio et MIDI</summary>
+  <developer id="io.github.ogen-technologies">
+    <name>GenJey Studio contributors</name>
+    <name xml:lang="fr">Contributeurs de GenJey Studio</name>
+  </developer>
+  <description>
+    <p>Arrange recordings, audio clips and MIDI notes on a shared timeline. Route tracks to a common bus, edit insert effects and export the mix or individual tracks as WAV files.</p>
+    <p xml:lang="fr">Assemblez des prises, des clips audio et des notes MIDI sur la même grille. Reliez plusieurs pistes à un bus, réglez les effets et exportez le mixage ou les pistes séparées en WAV.</p>
+  </description>
+  <launchable type="desktop-id">io.github.ogensec.genjeystudio.desktop</launchable>
+  <provides>
+    <binary>genjey-studio</binary>
+    <binary>studio-render</binary>
+  </provides>
+  <url type="homepage">https://github.com/ogen-technologies/GenJey-Studio</url>
+  <url type="bugtracker">https://github.com/ogen-technologies/GenJey-Studio/issues</url>
+  <releases>
+    <release version="1.0.0" type="stable" date="2026-12-29">
+      <description>
+        <p>First stable release with multitrack audio and MIDI editing, recording, clip fades, mixer buses, graphical effects, master monitoring, automatic mastering and WAV export.</p>
+        <p xml:lang="fr">Première version stable avec montage multipiste audio et MIDI, enregistrement, fondus, bus de mixage, effets graphiques, moniteur du master, mastering automatique et export WAV.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

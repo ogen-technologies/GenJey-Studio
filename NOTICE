@@ -1,0 +1,44 @@
+GenJey Studio
+Copyright (c) 2026 Studio contributors
+SPDX-License-Identifier: GPL-3.0-only
+
+GenJey Studio is free software. You may redistribute it and modify it under
+the GNU General Public License as published by the Free Software Foundation,
+version 3 only. It is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY, including the implied warranties of MERCHANTABILITY
+or FITNESS FOR A PARTICULAR PURPOSE, to the extent permitted by law.
+See LICENSE for the complete terms, including sections 15 and 16.
+
+The stable 1.0.0 distribution of 29 December 2026 consolidates the editor,
+mixer, full-length mastering audition, desktop integration and packaging
+changes. The switch from MIT to GPL-3.0-only applies to the combined
+program. Earlier MIT grants remain in force for material already received
+under those terms. Preserve the original notice in LICENSES/MIT.txt when
+redistributing that material.
+The combined program is offered under GPL-3.0-only, with the following
+separately licensed material.
+
+* The original SVG artwork in ui/qml/brand/ and synthetic demo signals in
+  examples/ retain their MIT license. See LICENSES/MIT.txt.
+* The AppStream metadata in packaging/ubuntu/ is distributed under the MIT
+  license in LICENSES/MIT.txt.
+* The two MP3 files in tests/fixtures/audio/ are dedicated to the public
+  domain under CC0-1.0. See their README and LICENSES/CC0-1.0.txt.
+* Third-party works and license texts keep their respective notices and
+  terms. See docs/THIRD_PARTY_NOTICES.txt, docs/licenses/ and, in the
+  source distribution, the individual packages in vendor/.
+* Rust standard library, copyright The Rust Project Developers.
+  See LICENSES/rust-1.99.0-library.html.gz for the compiler distribution's
+  copyright notices, licenses and exceptions for that library.
+* Qt is dynamically linked. See LICENSES/LGPL-3.0-only.txt and LICENSE.
+  Users may replace the compatible Qt libraries and debug modifications.
+  System libraries, FFmpeg and external tools are provided by the OS.
+
+Ordinary audio, MIDI and project files created with this application belong
+to their respective rightsholders. This notice does not license imported
+media or impose the program's license on your own music.
+
+For a distributed binary, obtain the matching genjey-studio-1.0.0-source.tar.xz
+alongside its .deb. It contains the project, build scripts, locked Cargo
+sources and instructions. The installed documentation is in
+/usr/share/doc/genjey-studio/. The project repository is https://github.com/ogen-technologies/GenJey-Studio.

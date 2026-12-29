@@ -1,0 +1,4 @@
+[alias]
+xtask = "run --locked -p xtask --"
+[build]
+jobs = 2

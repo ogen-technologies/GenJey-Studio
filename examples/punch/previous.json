@@ -1,0 +1,48 @@
+{
+  "revision": 1,
+  "document": {
+    "version": 6,
+    "id": 15785040273726188985,
+    "name": "Décompte et punch — original conservé",
+    "next_id": 3,
+    "tempo_milli_bpm": 120000,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 2,
+        "name": "Prise et traitements",
+        "kind": "Audio",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": null,
+        "solo": false,
+        "effects": []
+      }
+    ],
+    "assets": [],
+    "clips": [],
+    "placements": [],
+    "patterns": [],
+    "devices": [],
+    "routing": {
+      "connections": [
+        {
+          "id": {
+            "Main": 2
+          },
+          "source": {
+            "TrackOutput": 2
+          },
+          "destination": "MasterInput",
+          "gain": 1.0,
+          "tap": "PostFader"
+        }
+      ],
+      "sidechains": []
+    },
+    "take_sets": []
+  }
+}

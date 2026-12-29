@@ -1,0 +1,96 @@
+{
+  "arrangement_frames": 311040,
+  "arrangement_sha256": "bcc95eec585c97190548425e66af5a070504a8e0c74af313b2f76cef9cb57d94",
+  "frames": 306027,
+  "peak": 0.4072055220603943,
+  "preview_sha256": "56c65d1fe46b4dfad69360af2e5cba33c6572c164c0a0abb4d389b0ee9656b35",
+  "profile": "CORE_HEADLESS",
+  "quanta": [
+    137,
+    257
+  ],
+  "receipts": [
+    {
+      "engine_frame": 21002,
+      "serial": 1,
+      "transitions": [
+        {
+          "after": "Launcher { slot: 25, clip: 24 }",
+          "before": "Arrangement",
+          "track": 3
+        },
+        {
+          "after": "LauncherSilent",
+          "before": "Arrangement",
+          "track": 6
+        },
+        {
+          "after": "Launcher { slot: 35, clip: 34 }",
+          "before": "Arrangement",
+          "track": 13
+        }
+      ],
+      "transport_frame": 21003
+    },
+    {
+      "engine_frame": 84011,
+      "serial": 2,
+      "transitions": [
+        {
+          "after": "LauncherSilent",
+          "before": "Launcher { slot: 25, clip: 24 }",
+          "track": 3
+        },
+        {
+          "after": "LauncherSilent",
+          "before": "LauncherSilent",
+          "track": 6
+        },
+        {
+          "after": "LauncherSilent",
+          "before": "Arrangement",
+          "track": 9
+        },
+        {
+          "after": "LauncherSilent",
+          "before": "Launcher { slot: 35, clip: 34 }",
+          "track": 13
+        }
+      ],
+      "transport_frame": 84012
+    },
+    {
+      "engine_frame": 126016,
+      "serial": 3,
+      "transitions": [
+        {
+          "after": "Arrangement",
+          "before": "LauncherSilent",
+          "track": 3
+        },
+        {
+          "after": "Arrangement",
+          "before": "LauncherSilent",
+          "track": 6
+        },
+        {
+          "after": "Arrangement",
+          "before": "LauncherSilent",
+          "track": 9
+        },
+        {
+          "after": "Arrangement",
+          "before": "LauncherSilent",
+          "track": 13
+        }
+      ],
+      "transport_frame": 126017
+    }
+  ],
+  "reopen_bit_identical": true,
+  "revision": 22,
+  "sample_rate": 48000,
+  "schema": 8,
+  "scope": "Script de contrôle du moteur commun ; pas capture durable des gestes ni qualification matérielle",
+  "tempo_milli_bpm": 137125
+}

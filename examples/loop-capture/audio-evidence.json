@@ -1,0 +1,74 @@
+{
+  "block_pattern_frames": [
+    17,
+    137,
+    256,
+    1024,
+    4096
+  ],
+  "capture_frames": 144000,
+  "captured_blocks": 133,
+  "channels": 2,
+  "device_clock_wrap_tested": true,
+  "durable_frames": 144000,
+  "engine_end_frame": 144000,
+  "first_transport_frame": 18000,
+  "journal_sha256": "798bc3f0b2bd3bd1f27a6f61cfd924cac555bc48c1c790a51addc7b09eaf6760",
+  "live_engine_unchanged_by_export": true,
+  "loop_end_frame": 54000,
+  "loop_length_frames": 48000,
+  "loop_start_frame": 6000,
+  "lost_frames": null,
+  "mix_sha256": "f59162f3cd3e10631fb1140ae37d2fa4d0d64da90267850d61eeb1948fb53fbf",
+  "monitoring_once": true,
+  "offline_waits_for_durable_writer": true,
+  "passes": [
+    {
+      "destination_start": 12000,
+      "pass": 0,
+      "source_length": 36000,
+      "source_offset": 0
+    },
+    {
+      "destination_start": 0,
+      "pass": 1,
+      "source_length": 48000,
+      "source_offset": 36000
+    },
+    {
+      "destination_start": 0,
+      "pass": 2,
+      "source_length": 48000,
+      "source_offset": 84000
+    },
+    {
+      "destination_start": 0,
+      "pass": 3,
+      "source_length": 12000,
+      "source_offset": 132000
+    }
+  ],
+  "pcm16_tolerance": 0.0000152618408203125,
+  "pcm_sha256": "437aaa06a8819d15d7fff95859096dd1916fdd2f90f5b1f627d644ee7b5c680e",
+  "peak": 0.179993137717247,
+  "portable_copy_identical": true,
+  "portable_without_original_media": true,
+  "previous_complete_max_difference": 0.32980503141880035,
+  "raw_equals_generated_input": true,
+  "raw_sha256": "048a03b3aed8263a2190086b620825ae6d21f5c2ecd7c27e2e6fcf045b808882",
+  "recovery_identical": true,
+  "redo_preserves_content": true,
+  "render_frames": 54000,
+  "reopened_identical": true,
+  "sample_rate": 48000,
+  "selected_audio_max_error": 0.0000152587890625,
+  "selected_lane_id": 7,
+  "selected_pass": 2,
+  "selected_source_offset": 84000,
+  "short": false,
+  "spool_version": 2,
+  "terminal_reason": "UserStop",
+  "transport_end_frame": 18000,
+  "undo_preserves_media": true,
+  "validation": "CORE_HEADLESS original input fixture; no physical device/listening"
+}

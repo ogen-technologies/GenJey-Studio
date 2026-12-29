@@ -1,0 +1,28 @@
+#!/bin/sh
+set -eu
+case "$0" in
+    */*) binary=${0%/*}/studio-desktop ;;
+    *)   binary=/usr/bin/studio-desktop ;;
+esac
+
+# Starting from the applications grid must never write under the working directory.
+# Keep opening the previous default if a project already exists there.
+if [ "$#" -eq 0 ]; then
+    : "${HOME:?GenJey Studio requires a home directory}"
+    if [ -f "$HOME/studio-project/project.json" ] || [ -f "$HOME/studio-project/journal.bin" ]; then
+        set -- "$HOME/studio-project"
+    else
+        music=$(xdg-user-dir MUSIC 2>/dev/null || :)
+        case "$music" in
+            /*) [ -d "$music" ] && [ -w "$music" ] || music=$HOME ;;
+            *) music=$HOME ;;
+        esac
+        mkdir -p -- "$music/GenJey Studio"
+        set -- "$music/GenJey Studio/Session"
+    fi
+fi
+
+if [ -z "${STUDIO_JACK_LIBRARY:-}" ] && [ -x /usr/bin/pw-jack ]; then
+    exec /usr/bin/pw-jack "$binary" "$@"
+fi
+exec "$binary" "$@"

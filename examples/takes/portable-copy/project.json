@@ -1,0 +1,130 @@
+{
+  "revision": 9,
+  "document": {
+    "version": 6,
+    "id": 11068159512667417349,
+    "name": "Prises originales — comp non destructif",
+    "next_id": 11,
+    "tempo_milli_bpm": 120000,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 3,
+        "name": "Prise A",
+        "kind": "Audio",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": null,
+        "solo": false,
+        "effects": []
+      }
+    ],
+    "assets": [
+      {
+        "id": 2,
+        "hash": "70b5ca66e3a2684ce8fb30254c9b6377837c26bc5451f858eac8e88b0d5c1c08",
+        "relative_path": "media/70b5ca66e3a2684ce8fb30254c9b6377837c26bc5451f858eac8e88b0d5c1c08.wav",
+        "sample_rate": 44100,
+        "channels": 2,
+        "frames": 176400
+      },
+      {
+        "id": 8,
+        "hash": "0f1c4018633e5666de4795b3ac40cfb49bb8f7d17d69df8badc1827f138093a4",
+        "relative_path": "media/0f1c4018633e5666de4795b3ac40cfb49bb8f7d17d69df8badc1827f138093a4.wav",
+        "sample_rate": 44100,
+        "channels": 2,
+        "frames": 176400
+      }
+    ],
+    "clips": [
+      {
+        "id": 4,
+        "content": {
+          "kind": "CompAudio",
+          "take_set": 5,
+          "source_offset": 137,
+          "source_length": 176263
+        },
+        "length": 7674035,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false,
+        "comp_crossfades": [
+          {
+            "right_region": 10,
+            "frames": 442
+          }
+        ]
+      }
+    ],
+    "placements": [
+      {
+        "clip": 4,
+        "track": 3,
+        "start": 5965
+      }
+    ],
+    "patterns": [],
+    "devices": [],
+    "routing": {
+      "connections": [
+        {
+          "id": {
+            "Main": 3
+          },
+          "source": {
+            "TrackOutput": 3
+          },
+          "destination": "MasterInput",
+          "gain": 1.0,
+          "tap": "PostFader"
+        }
+      ],
+      "sidechains": []
+    },
+    "take_sets": [
+      {
+        "id": 5,
+        "sample_rate": 44100,
+        "length": 176400,
+        "lanes": [
+          {
+            "id": 6,
+            "name": "Prise originale",
+            "asset": 2,
+            "source_offset": 0,
+            "source_length": 176400,
+            "destination_start": 0
+          },
+          {
+            "id": 9,
+            "name": "Prise B — variation",
+            "asset": 8,
+            "source_offset": 0,
+            "source_length": 176400,
+            "destination_start": 0
+          }
+        ],
+        "regions": [
+          {
+            "id": 7,
+            "start": 0,
+            "length": 88200,
+            "lane": 6
+          },
+          {
+            "id": 10,
+            "start": 88200,
+            "length": 88200,
+            "lane": 9
+          }
+        ]
+      }
+    ]
+  }
+}

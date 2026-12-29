@@ -1,0 +1,22 @@
+{
+  "durable_blocks": 128,
+  "journal_sha256": "c4cbd913d67ecb7f93fa8db8aba83499e3ec7e8ad7ae71bc0148394b817c3e53",
+  "limitation": "Live FIFO and sequencer Off-before-On differ for equal-time voice stealing; no universal live/render identity asserted",
+  "live_peak": 0.18150797486305237,
+  "mix_frames": 42101,
+  "mix_sha256": "9a78b309169610bf7b6a2045b3068b3b8be28078d83394c9594ddb02f90c5d01",
+  "monitoring_survives_stop": true,
+  "notes": 4,
+  "profile": "CORE_HEADLESS admitted live events, no physical MIDI/audio device",
+  "quantum": 257,
+  "recording_end": 33033,
+  "recording_start": 137,
+  "render_peak": 0.18150797486305237,
+  "reopen_identical": true,
+  "sample_rate": 48000,
+  "tempo_milli_bpm": 137123,
+  "terminal_held_note_closed": true,
+  "timestamp_precision": "engine consumption, block offsets currently zero",
+  "undo_preserves_source_device": true,
+  "zero_duration_notes": 1
+}

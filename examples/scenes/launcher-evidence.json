@@ -1,0 +1,68 @@
+{
+  "arrangement_frames": 311040,
+  "arrangement_sha256": "bcc95eec585c97190548425e66af5a070504a8e0c74af313b2f76cef9cb57d94",
+  "frames": 306027,
+  "peak": 0.4113819897174835,
+  "preview_sha256": "e2d5e73421978506e6be558df335f93b13e7beac7a2a60b626016aedd478b405",
+  "profile": "CORE_HEADLESS",
+  "quanta": [
+    137,
+    257
+  ],
+  "receipts": [
+    {
+      "after": "Launcher { slot: 25, clip: 24 }",
+      "before": "Arrangement",
+      "engine_frame": 21002,
+      "serial": 1,
+      "track": 3,
+      "transport_frame": 21003
+    },
+    {
+      "after": "Launcher { slot: 35, clip: 34 }",
+      "before": "Arrangement",
+      "engine_frame": 21002,
+      "serial": 2,
+      "track": 13,
+      "transport_frame": 21003
+    },
+    {
+      "after": "Launcher { slot: 27, clip: 26 }",
+      "before": "Launcher { slot: 25, clip: 24 }",
+      "engine_frame": 84010,
+      "serial": 3,
+      "track": 3,
+      "transport_frame": 84011
+    },
+    {
+      "after": "LauncherSilent",
+      "before": "Launcher { slot: 27, clip: 26 }",
+      "engine_frame": 105013,
+      "serial": 4,
+      "track": 3,
+      "transport_frame": 105014
+    },
+    {
+      "after": "Arrangement",
+      "before": "LauncherSilent",
+      "engine_frame": 126016,
+      "serial": 5,
+      "track": 3,
+      "transport_frame": 126017
+    },
+    {
+      "after": "LauncherSilent",
+      "before": "Launcher { slot: 35, clip: 34 }",
+      "engine_frame": 147019,
+      "serial": 6,
+      "track": 13,
+      "transport_frame": 147020
+    }
+  ],
+  "reopen_bit_identical": true,
+  "revision": 21,
+  "sample_rate": 48000,
+  "schema": 8,
+  "scope": "Script de contrôle hors ligne ; pas capture des gestes ni qualification du matériel",
+  "tempo_milli_bpm": 137125
+}

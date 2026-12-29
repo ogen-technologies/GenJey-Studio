@@ -1,0 +1,10 @@
+[package]
+name = "studio-ui-model"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+studio-domain = { path = "../domain" }
+studio-realtime-contracts = { path = "../realtime-contracts" }
+serde_json.workspace = true

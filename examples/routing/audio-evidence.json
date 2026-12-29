@@ -1,0 +1,52 @@
+[
+  {
+    "file": "bus-dry.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 204000,
+    "duration_seconds": 4.25,
+    "peak_pcm16": 0.50799560546875,
+    "rms_pcm16": 0.061422932565762714,
+    "sha256": "bc749d3c0460b8c60f46bea91abc68a5129b177deebe5954293f06f9305e73fa"
+  },
+  {
+    "file": "demo-mix.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 192000,
+    "duration_seconds": 4.0,
+    "peak_pcm16": 0.7296142578125,
+    "rms_pcm16": 0.09057381573240525,
+    "sha256": "294b723ee129d6a7262f5b6a18174d0c8a8b76835c06d7386058180744501080"
+  },
+  {
+    "file": "return-solo.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 384000,
+    "duration_seconds": 8.0,
+    "peak_pcm16": 0.109344482421875,
+    "rms_pcm16": 0.012270686203283917,
+    "sha256": "4ca210090468df1d7b57e8133e9ded9fbebcc19817eab8173619f19b70404355"
+  },
+  {
+    "file": "routing-mix.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 384000,
+    "duration_seconds": 8.0,
+    "peak_pcm16": 0.493743896484375,
+    "rms_pcm16": 0.046568356552043055,
+    "sha256": "a99ac622dc71a97e6dc001e60f2358f397712a5e1efe8aaf4efba0d435f984d8"
+  },
+  {
+    "file": "routing-reopened.wav",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 384000,
+    "duration_seconds": 8.0,
+    "peak_pcm16": 0.493743896484375,
+    "rms_pcm16": 0.046568356552043055,
+    "sha256": "a99ac622dc71a97e6dc001e60f2358f397712a5e1efe8aaf4efba0d435f984d8"
+  }
+]

@@ -1,0 +1,13 @@
+[package]
+name = "studio-application"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+serde.workspace = true
+studio-domain = { path = "../domain" }
+studio-realtime-contracts = { path = "../realtime-contracts" }
+
+[dev-dependencies]
+serde_json.workspace = true

@@ -1,0 +1,19 @@
+[package]
+name = "studio-render"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+studio-domain = { path = "../../crates/domain" }
+studio-application = { path = "../../crates/application" }
+studio-realtime-contracts = { path = "../../crates/realtime-contracts" }
+studio-audio-engine = { path = "../../crates/audio-engine" }
+studio-graph-compiler = { path = "../../crates/graph-compiler" }
+studio-project-store = { path = "../../crates/project-store" }
+studio-media = { path = "../../crates/media" }
+studio-platform-linux = { path = "../../crates/platform-linux" }
+studio-project-worker = { path = "../../crates/project-worker" }
+studio-midi-file = { path = "../../crates/midi-file" }
+studio-recording = { path = "../../crates/recording" }
+serde_json.workspace = true

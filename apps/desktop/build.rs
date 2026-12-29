@@ -1,0 +1,192 @@
+use cxx_qt_build::{CxxQtBuilder, QmlModule};
+fn main() {
+    println!("cargo::rerun-if-changed=native/compressor_graph_smoke.h");
+    println!("cargo::rerun-if-changed=native/arrangement_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/arrangement_smoke.h");
+    println!("cargo::rerun-if-changed=native/note_links_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/note_links_smoke.h");
+    println!("cargo::rerun-if-changed=native/mastering_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/mastering_smoke.h");
+    println!("cargo::rerun-if-changed=native/production_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/production_smoke.h");
+    println!("cargo::rerun-if-changed=native/style.h");
+    println!("cargo::rerun-if-changed=native/navigation_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/navigation_smoke.h");
+    println!("cargo::rerun-if-changed=native/clip_editing_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/clip_editing_smoke.h");
+    println!("cargo::rerun-if-changed=native/audio_import_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/audio_import_smoke.h");
+    println!("cargo::rerun-if-changed=native/reference_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/reference_smoke.h");
+    println!("cargo::rerun-if-changed=native/scenes_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/scenes_smoke.h");
+    println!("cargo::rerun-if-changed=native/launcher_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/launcher_smoke.h");
+    println!("cargo::rerun-if-changed=native/sample_fx_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/sample_fx_smoke.h");
+    println!("cargo::rerun-if-changed=native/groups_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/groups_smoke.h");
+    println!("cargo::rerun-if-changed=native/midi_recording_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/midi_recording_smoke.h");
+    println!("cargo::rerun-if-changed=native/loop_capture_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/loop_capture_smoke.h");
+    println!("cargo::rerun-if-changed=native/takes_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/takes_smoke.h");
+    println!("cargo::rerun-if-changed=native/capture_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/capture_smoke.h");
+    println!("cargo::rerun-if-changed=native/mix_fx_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/mix_fx_smoke.h");
+    println!("cargo::rerun-if-changed=native/routing_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/routing_smoke.h");
+    println!("cargo::rerun-if-changed=native/smoke.cpp");
+    println!("cargo::rerun-if-changed=native/smoke.h");
+    println!("cargo::rerun-if-changed=native/smoke_windows.h");
+    println!("cargo::rerun-if-changed=native/track_fx_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/track_fx_smoke.h");
+    println!("cargo::rerun-if-changed=native/ui_corpus_smoke.cpp");
+    println!("cargo::rerun-if-changed=native/ui_corpus_smoke.h");
+    // qt-build-utils 0.10 runs qmlcachegen BEFORE qmltyperegistrar. An old
+    // plugin.qmltypes otherwise gives AOT calls stale QObject method indexes.
+    // Remove only this package's generated type cache; runtime resolution then
+    // uses the current metaobject. Never remove user QML or dependency files.
+    let types = std::path::PathBuf::from(std::env::var_os("OUT_DIR").expect("Cargo OUT_DIR"))
+        .join("qt-build-utils/qml_modules/Studio/Native/plugin.qmltypes");
+    match std::fs::remove_file(types) {
+        Ok(()) => {}
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => {}
+        Err(e) => panic!("Cannot invalidate generated QML type cache: {e}"),
+    }
+    if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("linux") {
+        println!("cargo::rustc-link-arg=-fuse-ld=lld");
+    }
+    let builder = CxxQtBuilder::new_qml_module(
+        QmlModule::new("Studio.Native")
+            .qml_file("qml/Main.qml")
+            .qml_file("qml/features/PianoEditor.qml")
+            .qml_file("qml/features/SynthEditor.qml")
+            .qml_file("qml/features/SampleEditor.qml")
+            .qml_file("qml/features/ArrangementView.qml")
+            .qml_file("qml/features/LauncherView.qml")
+            .qml_file("qml/features/ClipList.qml")
+            .qml_file("qml/features/CommandPalette.qml")
+            .qml_file("qml/features/NavigationHelp.qml")
+            .qml_file("qml/features/LiveMidiDialog.qml")
+            .qml_file("qml/features/CaptureDialog.qml")
+            .qml_file("qml/features/ClockDialog.qml")
+            .qml_file("qml/features/TakeEditor.qml")
+            .qml_file("qml/features/TrackManager.qml")
+            .qml_file("qml/features/TrackWindowBar.qml")
+            .qml_file("qml/features/RemoveInsertButton.qml")
+            .qml_file("qml/features/TrackAction.qml")
+            .qml_file("qml/features/TrackBrowser.qml")
+            .qml_file("qml/features/TrackDestination.qml")
+            .qml_file("qml/features/TrackGroupDialog.qml")
+            .qml_file("qml/features/TrackManagerTools.qml")
+            .qml_file("qml/features/TrackStrip.qml")
+            .qml_file("qml/features/TrackInsertRack.qml")
+            .qml_file("qml/features/TrackInsertEditor.qml")
+            .qml_file("qml/features/MixAdjustment.qml")
+            .qml_file("qml/features/MixFader.qml")
+            .qml_file("qml/features/TrackMixConsole.qml")
+            .qml_file("qml/features/TrackMixChannel.qml")
+            .qml_file("qml/features/TrackMixPath.qml")
+            .qml_file("qml/features/SharedChannel.qml")
+            .qml_file("qml/features/EffectLibrary.qml")
+            .qml_file("qml/features/EffectEditor.qml")
+            .qml_file("qml/features/QuickEffects.qml")
+            .qml_file("qml/components/MixGestures.qml")
+            .qml_file("qml/components/FxRemoveDialog.qml")
+            .qml_file("qml/components/WaveStyle.qml")
+            .qml_file("qml/components/WaveDisplayMenu.qml")
+            .qml_file("qml/components/WaveWindow.qml")
+            .qml_file("qml/features/ProjectShelf.qml")
+            .qml_file("qml/components/LocalLibrary.qml")
+            .qml_file("qml/features/MixerView.qml")
+            .qml_file("qml/features/CrossfadeDialog.qml")
+            .qml_file("qml/features/MarkerDialog.qml")
+            .qml_file("qml/features/SyncDialog.qml")
+            .qml_file("qml/components/EditingBar.qml")
+            .qml_file("qml/features/RoutingManager.qml")
+            .qml_file("qml/Tokens.qml")
+            .qml_file("qml/features/ProjectBrowser.qml")
+            .qml_file("qml/features/ClipInspector.qml")
+            .qml_file("qml/features/AudioClipEditor.qml")
+            .qml_file("qml/features/ClipFadeControls.qml")
+            .qml_file("qml/features/ClipFadeOverlay.qml")
+            .qml_file("qml/features/MasterMonitor.qml")
+            .qml_file("qml/features/MonitorSpectrum.qml")
+            .qml_file("qml/features/AutomationEditor.qml")
+            .qml_file("qml/features/MasteringDialog.qml")
+            .qml_file("qml/features/MasterPlayer.qml")
+            .qml_file("qml/features/MasterTimeline.qml")
+            .qml_file("qml/features/MasterSpectrum.qml")
+            .qml_file("qml/features/MasterInspection.qml")
+            .qml_file("qml/features/ProductionDialog.qml")
+            .qml_file("qml/components/PanelHandle.qml")
+            .qml_file("qml/components/StudioWindow.qml")
+            .qml_file("qml/components/WindowFrame.qml")
+            .qml_file("qml/components/Button.qml")
+            .qml_file("qml/components/CheckBox.qml")
+            .qml_file("qml/components/ComboBox.qml")
+            .qml_file("qml/components/Dial.qml")
+            .qml_file("qml/components/GenJeyLogo.qml")
+            .qml_file("qml/components/Icon.qml")
+            .qml_file("qml/components/StudioMenu.qml")
+            .qml_file("qml/components/MenuAction.qml")
+            .qml_file("qml/components/MenuDivider.qml")
+            .qml_file("qml/components/MenuHeading.qml")
+            .qml_file("qml/components/TrackContextMenu.qml")
+            .qml_file("qml/components/IconButton.qml")
+            .qml_file("qml/components/Slider.qml")
+            .qml_file("qml/components/TabButton.qml")
+            .qml_file("qml/components/TextField.qml")
+            .qml_file("qml/components/TransportBar.qml")
+            .qml_file("qml/components/StereoMeter.qml")
+            .qml_file("qml/components/MeterHistory.qml")
+            .qml_file("qml/components/ExternalAudioDropArea.qml")
+            .qml_file("qml/components/ClipContextMenu.qml")
+            .qml_file("qml/components/ViewportNavigation.qml")
+            .qml_file("qml/components/ScrollView.qml")
+            .qml_file("qml/components/ScrollBar.qml")
+            .qml_file("qml/components/EffectPrograms.qml")
+            .qml_file("qml/components/FxKnob.qml")
+            .qml_file("qml/components/InteractiveEffect.qml")
+            .qml_file("qml/components/EqGraph.qml")
+            .qml_file("qml/components/CompressorGraph.qml")
+            .qml_file("qml/components/FxDisplay.qml")
+            .qml_file("qml/components/WaveformCanvas.qml"),
+    )
+    .qrc_resources(["qml/brand/genjey.svg", "qml/brand/genjey-wordmark.svg"])
+    .qt_module("Quick")
+    .qt_module("QuickControls2")
+    .qt_module("Test");
+    // SAFETY: only adds a GUI test source/include; no generated ABI/compiler flags are changed.
+    unsafe {
+        builder.cc_builder(|cc| {
+            cc.include("native")
+                .file("native/smoke.cpp")
+                .file("native/arrangement_smoke.cpp")
+                .file("native/production_smoke.cpp")
+                .file("native/mastering_smoke.cpp")
+                .file("native/note_links_smoke.cpp")
+                .file("native/reference_smoke.cpp")
+                .file("native/navigation_smoke.cpp")
+                .file("native/ui_corpus_smoke.cpp")
+                .file("native/routing_smoke.cpp")
+                .file("native/track_fx_smoke.cpp")
+                .file("native/sample_fx_smoke.cpp")
+                .file("native/audio_import_smoke.cpp")
+                .file("native/clip_editing_smoke.cpp")
+                .file("native/launcher_smoke.cpp")
+                .file("native/scenes_smoke.cpp")
+                .file("native/mix_fx_smoke.cpp");
+            cc.file("native/midi_recording_smoke.cpp")
+                .file("native/groups_smoke.cpp");
+            cc.file("native/capture_smoke.cpp")
+                .file("native/loop_capture_smoke.cpp")
+                .file("native/takes_smoke.cpp");
+        })
+    }
+    .files(["src/bridge.rs"])
+    .build();
+}

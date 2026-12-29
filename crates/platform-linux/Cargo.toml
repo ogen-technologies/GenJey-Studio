@@ -1,0 +1,18 @@
+[package]
+name = "studio-platform-linux"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[features]
+default = []
+midi-input = []
+[dependencies]
+studio-application = { path = "../application" }
+studio-domain = { path = "../domain" }
+studio-realtime-contracts = { path = "../realtime-contracts" }
+studio-audio-engine = { path = "../audio-engine" }
+libloading.workspace = true
+rtrb.workspace = true
+[build-dependencies]
+cc.workspace = true

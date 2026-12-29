@@ -1,0 +1,369 @@
+{
+  "revision": 31,
+  "document": {
+    "version": 2,
+    "id": 12058793090722296372,
+    "name": "Boucle originale — instruments éditables",
+    "next_id": 42,
+    "tempo_milli_bpm": 120000,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 2,
+        "name": "Pulsations",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": 3
+      },
+      {
+        "id": 22,
+        "name": "Mélodie",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#d5a768",
+        "device": 23
+      },
+      {
+        "id": 34,
+        "name": "Basse",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#98bc7a",
+        "device": 35
+      }
+    ],
+    "assets": [],
+    "clips": [
+      {
+        "id": 5,
+        "content": {
+          "kind": "Notes",
+          "pattern": 4,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      },
+      {
+        "id": 25,
+        "content": {
+          "kind": "Notes",
+          "pattern": 24,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      },
+      {
+        "id": 37,
+        "content": {
+          "kind": "Notes",
+          "pattern": 36,
+          "offset": 0
+        },
+        "length": 7680000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false
+      }
+    ],
+    "placements": [
+      {
+        "clip": 5,
+        "track": 2,
+        "start": 0
+      },
+      {
+        "clip": 25,
+        "track": 22,
+        "start": 0
+      },
+      {
+        "clip": 37,
+        "track": 34,
+        "start": 0
+      }
+    ],
+    "patterns": [
+      {
+        "id": 4,
+        "name": "Pulsations",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 6,
+            "key": 36,
+            "velocity": 110,
+            "start": 0,
+            "length": 120000
+          },
+          {
+            "id": 7,
+            "key": 42,
+            "velocity": 60,
+            "start": 480000,
+            "length": 120000
+          },
+          {
+            "id": 8,
+            "key": 36,
+            "velocity": 110,
+            "start": 960000,
+            "length": 120000
+          },
+          {
+            "id": 9,
+            "key": 42,
+            "velocity": 60,
+            "start": 1440000,
+            "length": 120000
+          },
+          {
+            "id": 10,
+            "key": 36,
+            "velocity": 110,
+            "start": 1920000,
+            "length": 120000
+          },
+          {
+            "id": 11,
+            "key": 42,
+            "velocity": 60,
+            "start": 2400000,
+            "length": 120000
+          },
+          {
+            "id": 12,
+            "key": 36,
+            "velocity": 110,
+            "start": 2880000,
+            "length": 120000
+          },
+          {
+            "id": 13,
+            "key": 42,
+            "velocity": 60,
+            "start": 3360000,
+            "length": 120000
+          },
+          {
+            "id": 14,
+            "key": 36,
+            "velocity": 110,
+            "start": 3840000,
+            "length": 120000
+          },
+          {
+            "id": 15,
+            "key": 42,
+            "velocity": 60,
+            "start": 4320000,
+            "length": 120000
+          },
+          {
+            "id": 16,
+            "key": 36,
+            "velocity": 110,
+            "start": 4800000,
+            "length": 120000
+          },
+          {
+            "id": 17,
+            "key": 42,
+            "velocity": 60,
+            "start": 5280000,
+            "length": 120000
+          },
+          {
+            "id": 18,
+            "key": 36,
+            "velocity": 110,
+            "start": 5760000,
+            "length": 120000
+          },
+          {
+            "id": 19,
+            "key": 42,
+            "velocity": 60,
+            "start": 6240000,
+            "length": 120000
+          },
+          {
+            "id": 20,
+            "key": 36,
+            "velocity": 110,
+            "start": 6720000,
+            "length": 120000
+          },
+          {
+            "id": 21,
+            "key": 42,
+            "velocity": 60,
+            "start": 7200000,
+            "length": 120000
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "name": "Mélodie",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 26,
+            "key": 60,
+            "velocity": 90,
+            "start": 0,
+            "length": 600000
+          },
+          {
+            "id": 27,
+            "key": 64,
+            "velocity": 90,
+            "start": 960000,
+            "length": 600000
+          },
+          {
+            "id": 28,
+            "key": 67,
+            "velocity": 90,
+            "start": 1920000,
+            "length": 600000
+          },
+          {
+            "id": 29,
+            "key": 71,
+            "velocity": 90,
+            "start": 2880000,
+            "length": 600000
+          },
+          {
+            "id": 30,
+            "key": 69,
+            "velocity": 90,
+            "start": 3840000,
+            "length": 600000
+          },
+          {
+            "id": 31,
+            "key": 67,
+            "velocity": 90,
+            "start": 4800000,
+            "length": 600000
+          },
+          {
+            "id": 32,
+            "key": 64,
+            "velocity": 90,
+            "start": 5760000,
+            "length": 600000
+          },
+          {
+            "id": 33,
+            "key": 62,
+            "velocity": 90,
+            "start": 6720000,
+            "length": 600000
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "name": "Basse",
+        "length": 7680000,
+        "notes": [
+          {
+            "id": 38,
+            "key": 36,
+            "velocity": 100,
+            "start": 0,
+            "length": 1680000
+          },
+          {
+            "id": 39,
+            "key": 38,
+            "velocity": 100,
+            "start": 1920000,
+            "length": 1680000
+          },
+          {
+            "id": 40,
+            "key": 41,
+            "velocity": 100,
+            "start": 3840000,
+            "length": 1680000
+          },
+          {
+            "id": 41,
+            "key": 43,
+            "velocity": 100,
+            "start": 5760000,
+            "length": 1680000
+          }
+        ]
+      }
+    ],
+    "devices": [
+      {
+        "id": 3,
+        "kind": {
+          "kind": "SubtractiveSynth",
+          "state": {
+            "waveform": "Sine",
+            "attack_ms": 0.5,
+            "decay_ms": 80.0,
+            "sustain": 0.0,
+            "release_ms": 10.0,
+            "cutoff_hz": 5000.0,
+            "gain": 0.35
+          }
+        }
+      },
+      {
+        "id": 23,
+        "kind": {
+          "kind": "SubtractiveSynth",
+          "state": {
+            "waveform": "Saw",
+            "attack_ms": 8.0,
+            "decay_ms": 140.0,
+            "sustain": 0.45,
+            "release_ms": 120.0,
+            "cutoff_hz": 2400.0,
+            "gain": 0.14
+          }
+        }
+      },
+      {
+        "id": 35,
+        "kind": {
+          "kind": "SubtractiveSynth",
+          "state": {
+            "waveform": "Square",
+            "attack_ms": 3.0,
+            "decay_ms": 200.0,
+            "sustain": 0.7,
+            "release_ms": 80.0,
+            "cutoff_hz": 1100.0,
+            "gain": 0.18
+          }
+        }
+      }
+    ]
+  }
+}

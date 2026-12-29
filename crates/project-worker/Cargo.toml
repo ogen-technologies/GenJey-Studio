@@ -1,0 +1,15 @@
+[package]
+name = "studio-project-worker"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+studio-application = { path = "../application" }
+studio-domain = { path = "../domain" }
+studio-realtime-contracts = { path = "../realtime-contracts" }
+studio-audio-engine = { path = "../audio-engine" }
+studio-graph-compiler = { path = "../graph-compiler" }
+studio-media = { path = "../media" }
+studio-midi-file = { path = "../midi-file" }
+studio-project-store = { path = "../project-store" }

@@ -1,0 +1,17 @@
+{
+  "countin_audible": true,
+  "countin_frames": 96000,
+  "durable_frames": 120000,
+  "mix_frames": 42453,
+  "mix_sha256": "9ff124c17826c22ec3f60a482123bfa7b1e7af44bf57e6301771a7e013660b9b",
+  "peak": 0.17850081622600555,
+  "profile": "CORE_HEADLESS synthetic input, no hardware",
+  "punch_end": 36000,
+  "punch_start": 12000,
+  "raw_frames": 120000,
+  "raw_passes": 3,
+  "raw_sha256": "618bd82007aedff161e3184ca7740f8613356fd6757aadff7bca3ee09e9fe479",
+  "raw_unchanged_by_click": true,
+  "reopen_identical": true,
+  "undo_preserves_media": true
+}

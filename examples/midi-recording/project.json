@@ -1,0 +1,163 @@
+{
+  "revision": 6,
+  "document": {
+    "version": 6,
+    "id": 17456378156067632943,
+    "name": "Performance MIDI originale — notes et journal",
+    "next_id": 13,
+    "tempo_milli_bpm": 137123,
+    "numerator": 4,
+    "denominator": 4,
+    "tracks": [
+      {
+        "id": 2,
+        "name": "Synthé joué puis éditable",
+        "kind": "Instrument",
+        "gain": 1.0,
+        "pan": 0.0,
+        "muted": false,
+        "color": "#68b9d9",
+        "device": 3,
+        "solo": false,
+        "effects": [
+          6
+        ]
+      }
+    ],
+    "assets": [],
+    "clips": [
+      {
+        "id": 5,
+        "content": {
+          "kind": "Notes",
+          "pattern": 4,
+          "offset": 0
+        },
+        "length": 1920000,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false,
+        "comp_crossfades": []
+      },
+      {
+        "id": 8,
+        "content": {
+          "kind": "Notes",
+          "pattern": 7,
+          "offset": 0
+        },
+        "length": 1503599,
+        "gain": 1.0,
+        "fade_in": 0,
+        "fade_out": 0,
+        "reverse": false,
+        "comp_crossfades": []
+      }
+    ],
+    "placements": [
+      {
+        "clip": 5,
+        "track": 2,
+        "start": 0
+      },
+      {
+        "clip": 8,
+        "track": 2,
+        "start": 6262
+      }
+    ],
+    "patterns": [
+      {
+        "id": 4,
+        "name": "Synthé joué puis éditable",
+        "length": 1920000,
+        "notes": []
+      },
+      {
+        "id": 7,
+        "name": "Prise MIDI originale",
+        "length": 1503599,
+        "notes": [
+          {
+            "id": 9,
+            "key": 60,
+            "velocity": 100,
+            "start": 46987,
+            "length": 234938
+          },
+          {
+            "id": 10,
+            "key": 64,
+            "velocity": 92,
+            "start": 375900,
+            "length": 234937
+          },
+          {
+            "id": 11,
+            "key": 67,
+            "velocity": 108,
+            "start": 751800,
+            "length": 234937
+          },
+          {
+            "id": 12,
+            "key": 55,
+            "velocity": 100,
+            "start": 1221674,
+            "length": 281925
+          }
+        ]
+      }
+    ],
+    "devices": [
+      {
+        "id": 3,
+        "kind": {
+          "kind": "SubtractiveSynth",
+          "state": {
+            "waveform": "Saw",
+            "attack_ms": 5.0,
+            "decay_ms": 150.0,
+            "sustain": 0.65,
+            "release_ms": 120.0,
+            "cutoff_hz": 1800.0,
+            "gain": 0.2
+          }
+        }
+      },
+      {
+        "id": 6,
+        "kind": {
+          "kind": "Effect",
+          "state": {
+            "program": {
+              "kind": "ParametricEq",
+              "frequency_hz": 880.0,
+              "q": 0.7,
+              "gain_db": -3.0
+            },
+            "bypassed": false
+          }
+        }
+      }
+    ],
+    "routing": {
+      "connections": [
+        {
+          "id": {
+            "Main": 2
+          },
+          "source": {
+            "TrackOutput": 2
+          },
+          "destination": "MasterInput",
+          "gain": 1.0,
+          "tap": "PostFader"
+        }
+      ],
+      "sidechains": []
+    },
+    "take_sets": []
+  }
+}

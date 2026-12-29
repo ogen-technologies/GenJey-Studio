@@ -1,0 +1,14 @@
+{
+  "dissolve_preserves_inserts_routing_and_audio": true,
+  "group_id": 18,
+  "mix_sha256": "3cd4fb56177fbc5fb04d358493665d3ed85a7daafe93d95fc4f1d72e9882d33a",
+  "pdc_frames": 576,
+  "peak": 0.263229101896286,
+  "profile": "CORE_HEADLESS, no hardware listening",
+  "render_frames": 264192,
+  "reopen_identical": true,
+  "sample_rate": 48000,
+  "schema": 7,
+  "sources_immutable": true,
+  "visual_preserve_identical": true
+}

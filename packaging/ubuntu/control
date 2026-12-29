@@ -1,0 +1,17 @@
+Package: genjey-studio
+Version: 1.0.0
+Section: sound
+Priority: optional
+Architecture: amd64
+Maintainer: GenJey Studio contributors <genjey-studio@localhost>
+Homepage: https://github.com/ogen-technologies/GenJey-Studio
+Conflicts: studio (<= 1.4.0)
+Replaces: studio (<= 1.4.0)
+Depends: ffmpeg (>= 7:8.0), pipewire-bin, pipewire-jack | libjack-jackd2-0 | libjack0, qt6-wayland, qt6-qpa-plugins, libasound2t64 (>= 1.2.15.3), libc6 (>= 2.43), libstdc++6, libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.10.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.10.2), libqt6quickcontrols2-6 (>= 6.10.2), libqt6test6 (>= 6.10.2), qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-dialogs, qml6-module-qtqml-workerscript
+Recommends: pipewire-jack, xdg-user-dirs
+Description: GenJey Studio multitrack audio and MIDI workstation
+ Import WAV, MP3 and FLAC, edit groups of clips and fades, loop selections
+ and mix tracks through an insert console. Includes bus routing, sidechains,
+ capture, takes, scenes, stereo meters, track automation, beat alignment,
+ pitch and duration controls, multitrack WAV export and portable copies.
+ Free software under GNU GPL version 3 only. Built for Ubuntu.

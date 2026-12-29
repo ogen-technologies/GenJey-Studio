@@ -1,0 +1,25 @@
+[package]
+name = "studio-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+cxx.workspace = true
+cxx-qt.workspace = true
+cxx-qt-lib.workspace = true
+serde_json.workspace = true
+serde.workspace = true
+studio-domain = { path = "../../crates/domain" }
+studio-application = { path = "../../crates/application" }
+studio-realtime-contracts = { path = "../../crates/realtime-contracts" }
+studio-audio-engine = { path = "../../crates/audio-engine" }
+studio-graph-compiler = { path = "../../crates/graph-compiler" }
+studio-project-store = { path = "../../crates/project-store" }
+studio-media = { path = "../../crates/media" }
+studio-platform-linux = { path = "../../crates/platform-linux", features = ["midi-input"] }
+studio-project-worker = { path = "../../crates/project-worker" }
+studio-ui-model = { path = "../../crates/ui-model" }
+studio-recording = { path = "../../crates/recording" }
+[build-dependencies]
+cxx-qt-build.workspace = true

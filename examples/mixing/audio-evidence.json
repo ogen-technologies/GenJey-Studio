@@ -1,0 +1,42 @@
+{
+  "bass-ducked.wav": {
+    "sha256": "85e577293f3f61f9faa567e5259bd01841be71e46cc5b87e5465b8eac4f8d614",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 263856,
+    "peak": 0.028594970703125,
+    "rms": 0.009071030938800285
+  },
+  "mixing-mix.wav": {
+    "sha256": "8ba598803dfeba07b74719826a9a35525e0568a2756b2710ade16d4536647915",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 263856,
+    "peak": 0.40911865234375,
+    "rms": 0.042085423563317764
+  },
+  "demo-mix.wav": {
+    "sha256": "294b723ee129d6a7262f5b6a18174d0c8a8b76835c06d7386058180744501080",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 192000,
+    "peak": 0.7296142578125,
+    "rms": 0.09057381573240525
+  },
+  "bass-bypass.wav": {
+    "sha256": "b0a322868f7fe4239bfbaa42f42a515022eeb11396b37bc9836b6ab566fc547a",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 263856,
+    "peak": 0.123016357421875,
+    "rms": 0.02211566259350965
+  },
+  "mixing-reopened.wav": {
+    "sha256": "8ba598803dfeba07b74719826a9a35525e0568a2756b2710ade16d4536647915",
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 263856,
+    "peak": 0.40911865234375,
+    "rms": 0.042085423563317764
+  }
+}
